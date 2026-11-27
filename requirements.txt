@@ -1,0 +1,19 @@
+# Python libraries used by the converters. Anything that fails to install just
+# hides the conversions that need it.
+pillow>=11.3          # images (png/jpg/webp/avif/ico/...)
+pillow-heif           # iPhone .heic photos
+pymupdf               # pdf -> images/text, svg rendering
+pdf2docx              # pdf -> docx
+pypandoc_binary       # markdown/html/docx/epub/ipynb/... (bundles pandoc)
+pandas                # csv/xlsx/json/parquet tables
+openpyxl              # .xlsx
+xlrd                  # old .xls
+odfpy                 # .ods
+pyarrow               # .parquet / .feather
+tabulate              # markdown tables
+nbconvert             # ipynb -> html
+py7zr                 # .7z archives
+fonttools[woff]       # ttf/otf <-> woff/woff2
+pyyaml                # yaml
+tomli-w               # writing toml
+pywin32; sys_platform == "win32"   # Microsoft Office automation
