@@ -1,0 +1,10 @@
+# Let git normalise line endings, but pin the ones that matter.
+* text=auto
+
+# Batch files must stay CRLF or cmd.exe can choke on labels / goto.
+*.bat text eol=crlf
+
+# Everything else is LF so diffs stay clean no matter who edits it.
+*.py  text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
